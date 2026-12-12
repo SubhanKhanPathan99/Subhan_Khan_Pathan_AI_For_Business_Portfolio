@@ -2,6 +2,11 @@
 
 **Author:** Subhan Khan Pathan
 
+
+## Reflection
+
+**What I learned across all modules:** This course taught me how to frame machine-learning problems, prepare and explore data, train and evaluate models, compare algorithms, tune hyperparameters, reduce dimensionality, build neural networks, and apply NLP techniques.
+
 ## Skills Developed
 
 - Data preprocessing and data cleaning
@@ -19,9 +24,6 @@
 - Translating raw datasets into practical, evaluated solutions
 - Documenting decisions and iterating on model improvements
 
-## Reflection
-
-**What I learned across all modules:** This course taught me how to frame machine-learning problems, prepare and explore data, train and evaluate models, compare algorithms, tune hyperparameters, reduce dimensionality, build neural networks, and apply NLP techniques.
 
 **How these projects prepare me for real-world ML tasks:** These projects prepared me to move from raw datasets to practical, evaluated solutions by practicing the complete workflow, documenting decisions, diagnosing errors, selecting appropriate metrics, and improving models iteratively.
 
@@ -29,7 +31,7 @@
 
 I used generative AI as a learning and productivity aid for these projects to clarify concepts, suggest code structures, troubleshoot errors, improve explanations, and organize project documentation. I reviewed, tested, and adapted the generated suggestions against the course materials and project requirements, and I used the final implementations and conclusions only after verifying them independently.
 
-## Projects Completed
+<br ## Projects Completed>
 
 - Project 1, Chapter 1: Machine Learning Review
 - Project 2, Chapter 3: Classification
